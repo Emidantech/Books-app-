@@ -32,6 +32,7 @@ const Onboarding: React.FC = () => {
         style={styles.scrollView}
       >
         <View style={styles.page}>
+          {/* three circles svg you cn change to png  */}
           <Svg height="200" width="200" viewBox="0 0 100 100">
             <Circle cx="50" cy="50" r="40" stroke="black" strokeWidth="2.5" fill="lightblue" />
             <Rect x="30" y="30" width="40" height="40" fill="yellow" />
@@ -41,6 +42,7 @@ const Onboarding: React.FC = () => {
         </View>
 
         <View style={styles.page}>
+          {/* three circles svg you cn change to png  */}
           <Svg height="200" width="200" viewBox="0 0 100 100">
             <Rect x="10" y="10" width="80" height="80" fill="green" />
             <Circle cx="50" cy="50" r="30" fill="white" />
@@ -50,6 +52,7 @@ const Onboarding: React.FC = () => {
         </View>
 
         <View style={styles.page}>
+          {/* three circles svg you cn change to png  */}
           <Svg height="200" width="200" viewBox="0 0 100 100">
             <Circle cx="50" cy="50" r="45" fill="orange" />
             <Rect x="40" y="40" width="20" height="20" fill="black" />

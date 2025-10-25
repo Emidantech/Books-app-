@@ -33,18 +33,30 @@ When you're ready, run:
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Adding a ne book 
 
-## Learn more
+1. Add a new book to the `BOOKS` data array head to the `app/data/books.ts` file.
+use the following format:
 
-To learn more about developing your project with Expo, look at the following resources:
+```typescript
+export const BOOKS: Book[] = [
+  {
+    id: '1', // make sure the id is not used before
+    title: "Alice's Adventures in Wonderland", // book title
+    author: 'Lewis Carroll', // book author
+    content: `Down the Rabbit-Hole...`, // book content, spacing the content with new lines usee " "
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+  },
+];
+```
 
-## Join the community
+## To change anything in the books view page view head to 
+app/book/[id].tsx
 
-Join our community of developers creating universal apps.
+## To change the dsplay of the books list head to 
+app/books.tsx
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## To change the aap name ,version and other info head to 
+app.json
+
+## i a

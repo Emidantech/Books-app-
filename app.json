@@ -1,8 +1,8 @@
 {
   "expo": {
     "name": "Books Library",
-    "slug": "BooksLibraryApp",
-    "version": "1.0.0",
+    "slug": "boks",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "bookslibraryapp",
@@ -12,7 +12,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.ssizza.bookslibraryapp",
+      "package": "com.emidantech.bookslibraryapp",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -50,9 +50,9 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "232f13a5-1fb2-4afa-a88c-25b2c65369e1"
+        "projectId": "2aa9cb16-67e8-4b0d-a1a0-ecaad7ab17e6"
       }
     },
-    "owner": "ssizza"
+    "owner": "emidantech"
   }
 }
